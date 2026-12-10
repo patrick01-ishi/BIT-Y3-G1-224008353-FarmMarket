@@ -1,0 +1,1 @@
+[2026-12-10T08:33:59+01:00] ERROR SQLSTATE[HY000]: General error: 2006 MySQL server has gone away {"file":"C:\\xampp\\htdocs\\BIT-Y3-G1-224008353-FarmMarket\\src\\Models\\Produce.php","line":46}
